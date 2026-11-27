@@ -41,7 +41,7 @@ export const PROJECTS: Project[] = [
       'Eliminated DOM pressure using viewport virtualization and frame-budgeted scheduling.',
     ],
     challenges: [
-      'Preventing React re-renders from bogging down during concurrent metric bursts—solved with atomic ref-based canvas updates.',
+      'Preventing React re-renders from bogging down during concurrent metric bursts, solved with atomic ref-based canvas updates.',
       'Safeguarding the server event loop when clients experience network hiccups through active backpressure dropping.',
     ],
   },
@@ -118,7 +118,7 @@ export const PROJECTS: Project[] = [
       'Ultra-lightweight static outputs guaranteeing perfect Google Web Vitals.',
     ],
     challenges: [
-      'Ensuring large portfolio data payloads fit within URL length limits—engineered a deflate compression fallback.',
+      'Ensuring large portfolio data payloads fit within URL length limits, engineered with a deflate compression fallback.',
       'Designing flexible theme abstractions that seamlessly handle diverse content lengths without breaking layouts.',
     ],
   },
@@ -234,7 +234,7 @@ export const PROJECTS: Project[] = [
       'Automated custom domain verification and SSL provisioning.',
     ],
     challenges: [
-      'Handling sudden viral traffic spikes without database connection exhaustion—mitigated by Redis caching and connection pool tuning.',
+      'Handling sudden viral traffic spikes without database connection exhaustion, mitigated by Redis caching and connection pool tuning.',
       'Keeping click aggregations up to date without locking analytics tables during heavy write activity.',
     ],
   },

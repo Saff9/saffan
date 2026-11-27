@@ -108,7 +108,7 @@ export default async function ProfilePage({ params }: { params: Promise<{ userId
       },
       {
         type: 'paragraph',
-        text: 'My guiding rule today: If data exists at request time and does not change on user input, fetch it in a Server Component. Reserve useEffect strictly for browser-only synchronization—such as listening to window resize, attaching intersection observers, or integrating third-party canvas widgets.',
+        text: 'My guiding rule today: If data exists at request time and does not change on user input, fetch it in a Server Component. Reserve useEffect strictly for browser-only synchronization, such as listening to window resize, attaching intersection observers, or integrating third-party canvas widgets.',
       },
     ],
   },
@@ -122,7 +122,7 @@ export default async function ProfilePage({ params }: { params: Promise<{ userId
     body: [
       {
         type: 'paragraph',
-        text: 'Whenever I start building a real-time feature—whether it is streaming LLM token generation, live notification feeds, or an operational dashboard—the immediate architectural decision is transport: Server-Sent Events (SSE) or WebSockets?',
+        text: 'Whenever I start building a real-time feature (like streaming LLM tokens, live notification feeds, or an operational dashboard), the immediate architectural decision is transport: Server-Sent Events (SSE) or WebSockets?',
       },
       {
         type: 'paragraph',
@@ -291,12 +291,12 @@ const dmSans = DM_Sans({
       { type: 'heading', text: 'Eliminating Layout Shift (CLS: 0.00)' },
       {
         type: 'paragraph',
-        text: 'Cumulative Layout Shift happens when content loads asynchronously and pushes surrounding elements downward. Every dynamic element—interactive code blocks, avatars, banner alerts, and skeleton loaders—must have explicit dimensions or CSS aspect-ratio reservations before their content resolves.',
+        text: 'Cumulative Layout Shift happens when content loads asynchronously and pushes surrounding elements downward. Every dynamic element (interactive code blocks, avatars, banner alerts, and skeleton loaders) must have explicit dimensions or CSS aspect-ratio reservations before their content resolves.',
       },
       { type: 'heading', text: 'Interaction to Next Paint (INP) and Hydration' },
       {
         type: 'paragraph',
-        text: 'The single most effective way to lower main thread blocking time is not micro-optimizing JavaScript loops—it is simply shipping less JavaScript. By keeping page layouts and static prose inside React Server Components, only the interactive buttons, copy actions, and mobile navigation menus hydrate on the client. The browser main thread remains completely idle, ready to respond to user taps and clicks instantaneously.',
+        text: 'The single most effective way to lower main thread blocking time is not micro-optimizing JavaScript loops; it is simply shipping less JavaScript. By keeping page layouts and static prose inside React Server Components, only the interactive buttons, copy actions, and mobile navigation menus hydrate on the client. The browser main thread remains completely idle, ready to respond to user taps and clicks instantaneously.',
       },
       {
         type: 'quote',

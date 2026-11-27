@@ -17,8 +17,8 @@ export const SITE_URL = rawSiteUrl.replace(/\/$/, '');
 export const SITE_NAME = 'Saffan';
 
 /** Primary SERP title — keep under ~60 chars, brand first. */
-export const SITE_TITLE = 'Saffan — Web Developer, Work & Services';
+export const SITE_TITLE = 'Saffan | Full-Stack Web Developer, Next.js & AI Engineer';
 
-/** Primary SERP description — brand + what you offer, no host/platform noise. */
+/** Primary SERP description — brand + what you offer, high CTR. */
 export const SITE_DESCRIPTION =
-  'Saffan is a web developer and CS student. Explore Saffan Work (projects & case studies) and Saffan Services — fast Next.js sites, full-stack apps, and custom AI tools.';
+  'Full-stack web developer & CS student building ultra-fast Next.js websites, high-performance APIs, and autonomous AI agent workflows. Available for freelance and contract projects worldwide.';

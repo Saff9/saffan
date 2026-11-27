@@ -6,10 +6,10 @@ import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Saffan Stack — Tools & Technologies',
+    absolute: 'Saffan Tech Stack | Tools & Engineering Technologies',
   },
   description:
-    'Saffan Stack: Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, Redis, Docker, and AI agent tooling.',
+    'Saffan Tech Stack: Next.js, React, TypeScript, FastAPI, Node.js, PostgreSQL, Redis, Docker, and AI agent tooling.',
   keywords: [
     'Saffan stack',
     'Saffan tech stack',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/stack`,
   },
   openGraph: {
-    title: 'Saffan Stack — Tools & Technologies',
+    title: 'Saffan Tech Stack | Tools & Engineering Technologies',
     description: STACK_INTRO.subtitle,
     url: `${SITE_URL}/stack`,
     type: 'website',
@@ -30,13 +30,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: 'Saffan Stack — Tools & Technologies',
+        alt: 'Saffan Tech Stack | Tools & Engineering Technologies',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Saffan Stack — Tools & Technologies',
+    title: 'Saffan Tech Stack | Tools & Engineering Technologies',
     description: STACK_INTRO.subtitle,
     images: [`${SITE_URL}/twitter-image`],
   },

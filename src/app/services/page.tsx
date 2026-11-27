@@ -10,10 +10,10 @@ import { Check, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Saffan Services — Web Development & AI Packages',
+    absolute: 'Saffan Services | Web Development & Custom AI Packages',
   },
   description:
-    'Saffan Services: landing pages, complete websites, and custom AI apps with fixed prices in INR & USD. Hire Saffan for fast delivery and direct engineering.',
+    'Saffan Services: landing pages, complete websites, and custom AI apps with fixed prices in INR & USD. Direct communication with the engineer building your product.',
   keywords: [
     'Saffan services',
     'hire Saffan',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/services`,
   },
   openGraph: {
-    title: 'Saffan Services — Web Development & AI Packages',
+    title: 'Saffan Services | Web Development & Custom AI Packages',
     description: SERVICES_INTRO.subtitle,
     url: `${SITE_URL}/services`,
     type: 'website',
@@ -36,13 +36,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: 'Saffan Services — Pricing & Packages',
+        alt: 'Saffan Services | Pricing & Packages',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Saffan Services — Web Development & AI Packages',
+    title: 'Saffan Services | Web Development & Custom AI Packages',
     description: SERVICES_INTRO.subtitle,
     images: [`${SITE_URL}/twitter-image`],
   },
@@ -192,7 +192,7 @@ export default function ServicesPage() {
                         ? 'btn-ink pricing-cta justify-center'
                         : 'btn-outline pricing-cta--outline justify-center'
                     }
-                    aria-label={`${pkg.cta} — contact Saffan`}
+                    aria-label={`${pkg.cta}: contact Saffan`}
                   >
                     {pkg.cta}
                   </Link>

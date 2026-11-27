@@ -24,6 +24,8 @@ export type {
   ServicePackage,
   BlogPost,
   BlogBlock,
+  HostingPlatform,
+  HostingGuide,
 } from './content/types';
 
 // ── Data (the content itself) ───────────────────────────────────
@@ -40,3 +42,5 @@ export {
 } from './content/about';
 export { SERVICES_INTRO, SERVICE_PACKAGES } from './content/services';
 export { BLOG_POSTS } from './content/blog';
+export { HOSTING_PLATFORMS, HOSTING_GUIDES } from './content/hosting';
+

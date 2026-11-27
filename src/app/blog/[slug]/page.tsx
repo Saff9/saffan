@@ -34,8 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = `${SITE_URL}/blog/${post.slug}`;
 
   return {
-    title: { absolute: `${post.title} — Saffan Blog` },
-    description: `${post.dek} — from Saffan Blog.`,
+    title: { absolute: `${post.title} | Saffan Engineering Blog` },
+    description: post.dek,
     keywords: ['Saffan blog', 'Saffan', ...post.tags, 'web development'],
     alternates: {
       canonical: url,

@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 import { PERSONAL_INFO } from '@/lib/portfolio-data';
 
-export const alt = 'Saffan — Web Developer, Work & Services';
+export const alt = 'Saffan | Full-Stack Web Developer & AI Engineer';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 

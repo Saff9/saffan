@@ -68,7 +68,7 @@ export function VideoShowcase() {
             muted
             playsInline
             preload="auto"
-            aria-label="Saffan — Showreel"
+            aria-label="Saffan Showreel Video"
             className="h-full w-full object-cover"
           />
 

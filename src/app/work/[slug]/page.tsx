@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const stack = project.techStack.filter((t) => t.toLowerCase() !== 'vercel');
-  const title = `${project.title} — Saffan Work`;
-  const description = `${project.tagline} Part of Saffan Work. Built with ${stack.join(', ')}.`;
+  const title = `${project.title} | Case Study | Saffan`;
+  const description = `${project.tagline}. Production application engineered with ${stack.join(', ')}.`;
   const url = `${SITE_URL}/work/${project.slug}`;
 
   return {

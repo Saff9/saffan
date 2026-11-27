@@ -19,7 +19,7 @@ export const ABOUT_FACETS: AboutFacet[] = [
   },
   {
     role: 'Engineering speed',
-    blurb: 'Performance is UX. I target 95+ Lighthouse scores by default—leveraging Server Components, minimal client JS, and edge caching.',
+    blurb: 'Performance is UX. I target 95+ Lighthouse scores by default by leveraging Server Components, minimal client JS, and edge caching.',
   },
   {
     role: 'How I learn',
@@ -34,7 +34,7 @@ export const ABOUT_FACETS: AboutFacet[] = [
 export const SOUL_FUEL: SoulItem[] = [
   { title: 'Shipping early', body: 'A deployed project in real hands teaches tenfold more than theoretical architecture locked in a draft branch.' },
   { title: 'Sub-second UX', body: 'Software should feel as tactile and responsive as physical tools. Sluggish interfaces pull users out of flow.' },
-  { title: 'Practical autonomy', body: 'Giving LLMs deterministic tools—databases, HTTP APIs, file readers—transforms them from toys into real force multipliers.' },
+  { title: 'Practical autonomy', body: 'Giving LLMs deterministic tools, like databases, HTTP APIs, and file readers, transforms them from toys into real force multipliers.' },
 ];
 
 export const NERD_OUTS: SoulItem[] = [
@@ -53,9 +53,9 @@ export const ENERGY_SOURCES: SoulItem[] = [
 
 export const WORK_INTRO = {
   eyebrow: 'Portfolio',
-  title: 'Saffan Work',
+  title: 'Selected Work',
   subtitle:
-    'Saffan Work — full-stack applications, real-time dashboards, and autonomous agent systems built from first principles.',
+    'Full-stack applications, real-time dashboards, and autonomous agent systems built from first principles.',
 };
 
 export const STACK_INTRO = {

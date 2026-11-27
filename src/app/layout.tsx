@@ -129,6 +129,9 @@ const personSchema = {
     'Express',
     'AI Agent Development',
     'Full Stack Development',
+    'Cloud Deployment & Hosting Architecture',
+    'Docker & Containerization',
+    'Zero Egress Cloud Infrastructure',
   ],
   description: PERSONAL_INFO.bio,
   areaServed: 'Worldwide',
@@ -149,7 +152,7 @@ const websiteSchema = {
 const videoSchema = {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
-  name: 'Saffan — Web Development & AI Agents Portfolio Reel',
+  name: 'Saffan | Web Development & AI Agents Portfolio Reel',
   description:
     'Showcase of Saffan Work: modern web apps, scalable backends, and AI workflows by Saffan.',
   thumbnailUrl: [`${SITE_URL}/opengraph-image`, `${SITE_URL}/twitter-image`],

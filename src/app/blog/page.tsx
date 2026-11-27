@@ -7,10 +7,10 @@ import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Saffan Blog — Engineering Notes',
+    absolute: 'Saffan Blog | Engineering Notes & Web Architecture',
   },
   description:
-    'Saffan Blog: notes on Next.js, real-time APIs, FastAPI vs Express, and performance — written from production work by Saffan.',
+    'Saffan Blog: notes on Next.js, real-time APIs, FastAPI vs Express, and web performance, written from production work by Saffan.',
   keywords: [
     'Saffan blog',
     'Saffan engineering',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/blog`,
   },
   openGraph: {
-    title: 'Saffan Blog — Engineering Notes',
+    title: 'Saffan Blog | Engineering Notes & Web Architecture',
     description: 'Technical notes on web engineering and AI systems by Saffan.',
     url: `${SITE_URL}/blog`,
     type: 'website',
@@ -31,13 +31,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: 'Saffan Blog — Engineering Notes',
+        alt: 'Saffan Blog | Engineering Notes',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Saffan Blog — Engineering Notes',
+    title: 'Saffan Blog | Engineering Notes & Web Architecture',
     description: 'Technical notes on web engineering and AI systems by Saffan.',
     images: [`${SITE_URL}/twitter-image`],
   },

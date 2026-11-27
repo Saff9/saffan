@@ -66,7 +66,7 @@ export function SiteNav() {
       {/* Brand logo & home link */}
       <Link
         href="/"
-        aria-label="Saffan — Home"
+        aria-label="Saffan Home"
         className="flex items-center gap-2.5 transition-transform active:scale-95"
       >
         <img

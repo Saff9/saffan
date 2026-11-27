@@ -9,26 +9,33 @@ import { ArrowRight, ArrowDownRight, Github, Send } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Saffan — Web Developer, Work & Services',
+    absolute: 'Saffan | Full-Stack Web Developer, Next.js & AI Engineer',
   },
   description:
-    'Saffan builds fast Next.js websites, full-stack software, and AI agents. Browse Saffan Work and hire Saffan Services for landing pages, websites, and custom apps.',
+    'Full-stack web developer and CS student building ultra-fast Next.js websites, high-performance backends, and autonomous AI agents. Explore production case studies or hire Saffan for freelance web development.',
   keywords: [
     'Saffan',
-    'Saffan work',
-    'Saffan services',
+    'Saffan portfolio',
     'Saffan web developer',
+    'Saffan services',
+    'Saffan work',
     'hire Saffan',
     'Next.js developer',
     'full stack developer portfolio',
+    'hire Next.js developer',
+    'freelance web developer',
+    'FastAPI developer',
+    'AI agent engineer',
+    'custom web development',
+    'high performance web apps',
   ],
   alternates: {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: 'Saffan — Web Developer, Work & Services',
+    title: 'Saffan | Full-Stack Web Developer, Next.js & AI Engineer',
     description:
-      'Saffan builds fast Next.js websites, full-stack software, and AI agents. Explore Saffan Work and Saffan Services.',
+      'Full-stack web developer and CS student building ultra-fast Next.js websites, high-performance backends, and autonomous AI agents. Available for freelance & contract work worldwide.',
     url: SITE_URL,
     siteName: SITE_NAME,
     type: 'website',

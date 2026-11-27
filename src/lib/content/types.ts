@@ -137,3 +137,62 @@ export interface BlogPost {
   tags: string[];
   body: BlogBlock[];
 }
+
+/**
+ * Hosting Platform Comparison entry.
+ */
+export interface HostingPlatform {
+  id: string;
+  name: string;
+  badge: string;
+  bestFor: string;
+  pricingFreeTier: string;
+  pricingPaidTier: string;
+  coldStartTime: string;
+  frameworkSupport: string;
+  dockerSupport: boolean;
+  webSocketsSupport: boolean;
+  persistentDisks: boolean;
+  edgeNetworkLocations: string;
+  keyPros: string[];
+  keyCons: string[];
+  guideSlug: string;
+}
+
+/**
+ * In-depth technical deployment and hosting guide.
+ */
+export interface HostingGuide {
+  slug: string;
+  title: string;
+  dek: string;
+  platform: string;
+  lastUpdated: string;
+  readTime: string;
+  tags: string[];
+  summary: string;
+  pricingDetails: {
+    freeTier: string;
+    starterPaid: string;
+    bandwidth: string;
+    executionLimits: string;
+  };
+  keyFeatures: string[];
+  caveatsAndGotchas: string[];
+  configSnippet: {
+    filename: string;
+    lang: string;
+    code: string;
+    explanation: string;
+  };
+  comparisonVsAlternative: {
+    alternativeName: string;
+    verdict: string;
+    reasons: string[];
+  };
+  faq: {
+    q: string;
+    a: string;
+  }[];
+}
+

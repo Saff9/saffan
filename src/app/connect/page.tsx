@@ -10,7 +10,7 @@ import { Github, Send, MessageCircle, ArrowRight, Mail } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Contact Saffan — Hire Web Developer',
+    absolute: 'Contact Saffan | Hire Web Developer & AI Engineer',
   },
   description:
     'Contact Saffan to hire for web development, full-stack apps, or custom AI tools. Project inquiries via form, email, or Telegram.',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/connect`,
   },
   openGraph: {
-    title: 'Contact Saffan — Hire Web Developer',
+    title: 'Contact Saffan | Hire Web Developer & AI Engineer',
     description: 'Contact Saffan for freelance web development and AI projects.',
     url: `${SITE_URL}/connect`,
     type: 'website',
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: 'Contact Saffan — Hire Web Developer',
+        alt: 'Contact Saffan | Hire Web Developer & AI Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact Saffan — Hire Web Developer',
+    title: 'Contact Saffan | Hire Web Developer & AI Engineer',
     description: 'Contact Saffan for freelance web development and AI projects.',
     images: [`${SITE_URL}/twitter-image`],
   },

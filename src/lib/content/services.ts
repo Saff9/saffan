@@ -6,9 +6,9 @@ import type { ServicePackage } from './types';
 
 export const SERVICES_INTRO = {
   eyebrow: 'Services & Pricing',
-  title: 'Saffan Services',
+  title: 'Client Services',
   subtitle:
-    'Saffan Services covers landing pages, full websites, and custom AI apps. Transparent deliverables, fixed pricing, and direct engineering — no agency middlemen.',
+    'Landing pages, complete multi-page websites, and custom full-stack AI applications with transparent deliverables, fixed pricing, and direct communication with the engineer building your product.',
 };
 
 export const SERVICE_PACKAGES: ServicePackage[] = [

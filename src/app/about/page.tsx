@@ -16,7 +16,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'About Saffan — Web Developer & CS Student',
+    absolute: 'About Saffan | Web Developer & Computer Science Student',
   },
   description:
     'About Saffan: Computer Science student and full-stack web developer building fast apps, APIs, and AI tools. Background, philosophy, and stack.',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/about`,
   },
   openGraph: {
-    title: 'About Saffan — Web Developer & CS Student',
+    title: 'About Saffan | Web Developer & Computer Science Student',
     description: PERSONAL_INFO.bio,
     url: `${SITE_URL}/about`,
     type: 'profile',
@@ -40,13 +40,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: 'About Saffan — Web Developer & CS Student',
+        alt: 'About Saffan | Web Developer & Computer Science Student',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Saffan — Web Developer & CS Student',
+    title: 'About Saffan | Web Developer & Computer Science Student',
     description: PERSONAL_INFO.bio,
     images: [`${SITE_URL}/twitter-image`],
   },

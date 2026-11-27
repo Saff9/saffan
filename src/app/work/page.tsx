@@ -6,10 +6,10 @@ import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Saffan Work — Projects & Case Studies',
+    absolute: 'Saffan Work | Production Projects & Case Studies',
   },
   description:
-    'Saffan Work: production web apps, real-time dashboards, high-throughput APIs, and AI agent systems. Case studies from Saffan’s portfolio.',
+    'Saffan Work: production web apps, real-time dashboards, high-throughput APIs, and AI agent systems. Technical case studies from Saffan’s portfolio.',
   keywords: [
     'Saffan work',
     'Saffan projects',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/work`,
   },
   openGraph: {
-    title: 'Saffan Work — Projects & Case Studies',
+    title: 'Saffan Work | Production Projects & Case Studies',
     description: WORK_INTRO.subtitle,
     url: `${SITE_URL}/work`,
     type: 'website',
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: 'Saffan Work — Projects & Case Studies',
+        alt: 'Saffan Work | Projects & Case Studies',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Saffan Work — Projects & Case Studies',
+    title: 'Saffan Work | Production Projects & Case Studies',
     description: WORK_INTRO.subtitle,
     images: [`${SITE_URL}/twitter-image`],
   },

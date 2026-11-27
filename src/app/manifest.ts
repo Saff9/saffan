@@ -4,7 +4,7 @@ import { SITE_DESCRIPTION } from '@/lib/site';
 // Web app manifest — served at /manifest.webmanifest
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Saffan — Web Developer, Work & Services',
+    name: 'Saffan | Full-Stack Web Developer & AI Engineer',
     short_name: 'Saffan',
     description: SITE_DESCRIPTION,
     start_url: '/',
